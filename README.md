@@ -11,15 +11,15 @@
   <tbody>
     <tr>
       <td><strong>Total Contributions</strong></td>
-      <td>735</td>
+      <td>746</td>
       <td><strong>Current Streak</strong></td>
-      <td>13 <span>(11/18/26 - 11/30/26)</span></td>
+      <td>14 <span>(11/18/26 - 12/1/26)</span></td>
     </tr>
     <tr>
       <td><strong>Total Commits</strong></td>
-      <td>682</td>
+      <td>693</td>
       <td><strong>Longest Streak</strong></td>
-      <td>13 <span>(4/29/26 - 5/11/26)</span></td>
+      <td>14 <span>(11/18/26 - 12/1/26)</span></td>
     </tr>
     <tr>
       <td><strong>Total Pull Requests</strong></td>
